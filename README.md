@@ -4,5 +4,5 @@ I chose this SDG  because i feel like it affects us more in kenya and the world 
 Definition of the SDG indicator: Indicator 1.1.1 is the “proportion of the population living below the international poverty line by sex,age,employment status and geographic location in the UN SDG framework.The international poverty line is defined as living on 3$ per day.
 
 *REFERENCES*
-https://ourworldindata.org/sdgs/no-poverty
-https://sdgs.un.org/goals/goal1
+* https://ourworldindata.org/sdgs/no-poverty
+* https://sdgs.un.org/goals/goal1
